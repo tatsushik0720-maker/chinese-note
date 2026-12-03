@@ -10,8 +10,8 @@
 <meta name="theme-color" content="#f6f3ee" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#141211" media="(prefers-color-scheme: dark)">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="apple-touch-icon" href="icon-180.png">
-<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-180.png?v=01954e5e">
+<link rel="icon" href="icon-192.png?v=01954e5e">
 <style>:root{color-scheme:light}body{margin:0}img{max-width:100%}[hidden]{display:none!important}*{touch-action:pan-x pan-y}</style>
 <script>
 ['gesturestart', 'gesturechange', 'gestureend'].forEach(t => document.addEventListener(t, e => e.preventDefault(), { passive: false }));
@@ -284,6 +284,78 @@ const LESSONS=[
   {zh:"电话",py:"diànhuà",pos:"名",ja:"電話",note:"打电话：電話をかける"},
   {zh:"给",py:"gěi",pos:"前",ja:"〜に、〜のために"},
   {zh:"还是",py:"háishi",pos:"接",ja:"〜か、それとも〜か"}
+ ],ps:[
+  {zh:"这家面馆你来过吗？",py:"Zhè jiā miànguǎn nǐ láiguo ma?",ja:"この麺屋に来たことがありますか。",note:"家：店を数える量詞（1軒）"},
+  {zh:"这儿比别的地方便宜。",py:"Zhèr bǐ bié de dìfang piányi.",ja:"ここは他の所より安いです。"},
+  {zh:"你吃担担面还是吃牛肉面？",py:"Nǐ chī dàndanmiàn háishi chī niúròumiàn?",ja:"担担麺を食べますか、それとも牛肉麺を食べますか。"},
+  {zh:"下次我给你做吧。",py:"Xiàcì wǒ gěi nǐ zuò ba.",ja:"今度、私があなたに作ってあげましょう。"},
+  {zh:"今天比昨天凉快。",py:"Jīntiān bǐ zuótiān liángkuai.",ja:"今日は昨日より涼しい。",note:"A 比 B〜。比較の文の形容詞には「很」を付けない"},
+  {zh:"东京没有北京冷。",py:"Dōngjīng méiyou Běijīng lěng.",ja:"東京は北京ほど寒くない。",note:"否定は「没有」を使う。×东京比北京不冷"},
+  {zh:"爸爸比妈妈大四岁。",py:"Bàba bǐ māma dà sì suì.",ja:"父は母より4歳年上です。",note:"差は形容詞の後に置く"},
+  {zh:"我比弟弟高一点儿。",py:"Wǒ bǐ dìdi gāo yìdiǎnr.",ja:"私は弟より少し背が高い。",note:"語順に注意。×一点儿高"},
+  {zh:"英语比汉语难一点儿。",py:"Yīngyǔ bǐ Hànyǔ nán yìdiǎnr.",ja:"英語は中国語より少し難しい。"},
+  {zh:"今天没有昨天热。",py:"Jīntiān méiyou zuótiān rè.",ja:"今日は昨日ほど暑くない。"},
+  {zh:"我比姐姐小两岁。",py:"Wǒ bǐ jiějie xiǎo liǎng suì.",ja:"私は姉より2歳年下です。",note:"年下である：小 xiǎo"},
+  {zh:"我吃过北京烤鸭。",py:"Wǒ chīguo Běijīng kǎoyā.",ja:"私は北京ダックを食べたことがあります。",note:"動詞＋过：〜したことがある"},
+  {zh:"我没看过中国电影。",py:"Wǒ méi kànguo Zhōngguó diànyǐng.",ja:"私は中国映画を見たことがありません。",note:"否定は「没（有）」。「了」と違って「过」は残る"},
+  {zh:"你去过迪士尼乐园吗？",py:"Nǐ qùguo Díshìní lèyuán ma?",ja:"ディズニーランドに行ったことがありますか。"},
+  {zh:"妈妈给我做饭。",py:"Māma gěi wǒ zuò fàn.",ja:"母は私にご飯を作ってくれます。",note:"给＋人＋動詞：〜に（〜のために）…する"},
+  {zh:"爸爸不给弟弟买手机。",py:"Bàba bù gěi dìdi mǎi shǒujī.",ja:"父は弟に携帯電話を買ってあげません。",note:"否定の「不」「没」は「给」の前に置く"},
+  {zh:"今天晚上我给你打电话。",py:"Jīntiān wǎnshang wǒ gěi nǐ dǎ diànhuà.",ja:"今晩、私はあなたに電話します。"},
+  {zh:"我给你做好吃的炒饭。",py:"Wǒ gěi nǐ zuò hǎochī de chǎofàn.",ja:"私はあなたにおいしいチャーハンを作ってあげます。",note:"「おいしい〜」は 好吃的〜"},
+  {zh:"你给谁打电话？",py:"Nǐ gěi shéi dǎ diànhuà?",ja:"あなたは誰に電話をしますか。",note:"動詞「打」を忘れない"},
+  {zh:"你喝咖啡还是喝红茶？",py:"Nǐ hē kāfēi háishi hē hóngchá?",ja:"コーヒーを飲みますか、それとも紅茶を飲みますか。",note:"A 还是 B？ 文末に「吗」を付けない"},
+  {zh:"李丽是老师还是留学生？",py:"Lǐ Lì shì lǎoshī háishi liúxuéshēng?",ja:"李麗さんは先生ですか、それとも留学生ですか。"},
+  {zh:"她星期六来还是星期天来？",py:"Tā xīngqīliù lái háishi xīngqītiān lái?",ja:"彼女は土曜日に来ますか、それとも日曜日に来ますか。"},
+  {zh:"吃了",py:"chī le",ja:"食べた"},
+  {zh:"没吃",py:"méi chī",ja:"食べなかった",note:"「了」も「过」も付けない"},
+  {zh:"吃过",py:"chīguo",ja:"食べたことがある",note:"过：経験"},
+  {zh:"没吃过",py:"méi chīguo",ja:"食べたことがない"},
+  {zh:"你滑过冰吗？",py:"Nǐ huáguo bīng ma?",ja:"スケートをしたことがありますか。",note:"滑冰は離合詞。「过」は間に入る"},
+  {zh:"你想吃汉堡包还是想吃炒饭？",py:"Nǐ xiǎng chī hànbǎobāo háishi xiǎng chī chǎofàn?",ja:"ハンバーガーを食べたいですか、それともチャーハンを食べたいですか。"},
+  {zh:"汉语比英语难吗？",py:"Hànyǔ bǐ Yīngyǔ nán ma?",ja:"中国語は英語より難しいですか。"},
+  {zh:"你明天去游泳还是在家看电视？",py:"Nǐ míngtiān qù yóuyǒng háishi zài jiā kàn diànshì?",ja:"あなたは明日泳ぎに行きますか、それとも家でテレビを見ますか。",note:"「泳ぎに行く」は 去游泳"},
+  {zh:"我没滑过雪。我想去北海道滑雪。",py:"Wǒ méi huáguo xuě. Wǒ xiǎng qù Běihǎidào huáxuě.",ja:"私はスキーをしたことがありません。私は北海道にスキーをしに行きたいです。"},
+  {zh:"今天是我妈妈的生日。我给妈妈买蛋糕了。",py:"Jīntiān shì wǒ māma de shēngrì. Wǒ gěi māma mǎi dàngāo le.",ja:"今日は母の誕生日です。私は母にケーキを買いました。",note:"「买过」ではなく「给妈妈买〜了」"}
+ ]},
+ {id:"10",title:"第10課",ws:[
+  {zh:"起床",py:"qǐ//chuáng",pos:"動",ja:"起きる",note:"我七点起床：私は7時に起きます"},
+  {zh:"早饭",py:"zǎofàn",pos:"名",ja:"朝ご飯"},
+  {zh:"上课",py:"shàng//kè",pos:"動",ja:"授業を受ける"},
+  {zh:"写",py:"xiě",pos:"動",ja:"書く",note:"「写す」ではない"},
+  {zh:"报告",py:"bàogào",pos:"名",ja:"レポート"},
+  {zh:"活动",py:"huódòng",pos:"名",ja:"活動",note:"動詞で「活動する」にもなる"},
+  {zh:"晚饭",py:"wǎnfàn",pos:"名",ja:"晩ご飯"},
+  {zh:"洗澡",py:"xǐ//zǎo",pos:"動",ja:"入浴する"},
+  {zh:"睡觉",py:"shuì//jiào",pos:"動",ja:"寝る",note:"睡八个小时觉：8時間寝る"},
+  {zh:"不太",py:"bú tài",pos:"副",ja:"あまり〜でない"},
+  {zh:"坐",py:"zuò",pos:"動",ja:"（乗り物に）乗る、座る"},
+  {zh:"电车",py:"diànchē",pos:"名",ja:"電車"},
+  {zh:"路上",py:"lùshang",pos:"名",ja:"途中、道中"},
+  {zh:"实验",py:"shíyàn",pos:"名",ja:"実験"},
+  {zh:"常常",py:"chángcháng",pos:"副",ja:"よく、いつも"},
+  {zh:"练习",py:"liànxí",pos:"動",ja:"練習する",note:"名詞で「練習」にもなる"},
+  {zh:"左右",py:"zuǒyòu",pos:"名",ja:"くらい",note:"二十岁左右：20歳くらい"},
+  {zh:"从",py:"cóng",pos:"前",ja:"〜から（場所や時間の起点）"},
+  {zh:"到",py:"dào",pos:"前",ja:"〜まで（場所や時間の到着点）"},
+  {zh:"每天",py:"měitiān",pos:"名",ja:"毎日"},
+  {zh:"开始",py:"kāishǐ",pos:"動",ja:"始める"},
+  {zh:"离",py:"lí",pos:"前",ja:"〜から（2つの場所・時間の隔たり）"},
+  {zh:"车站",py:"chēzhàn",pos:"名",ja:"（電車や地下鉄の）駅、バス停"},
+  {zh:"近",py:"jìn",pos:"形",ja:"近い"},
+  {zh:"圣诞节",py:"Shèngdàn Jié",pos:"名",ja:"クリスマス"},
+  {zh:"要",py:"yào",pos:"動",ja:"（時間や費用が）かかる"},
+  {zh:"远",py:"yuǎn",pos:"形",ja:"遠い"},
+  {zh:"要",py:"yào",pos:"助動",ja:"〜しなくてはいけない",k:"要2"},
+  {zh:"不用",py:"búyòng",pos:"動",ja:"〜する必要がない"},
+  {zh:"多长时间",py:"duō cháng shíjiān",pos:"組",ja:"どのくらいの時間"},
+  {zh:"次",py:"cì",pos:"量",ja:"〜回、〜度"},
+  {zh:"换车",py:"huàn//chē",pos:"動",ja:"（バスや電車を）乗り換える"},
+  {zh:"休息",py:"xiūxi",pos:"動",ja:"休む",note:"名詞で「休息」にもなる"},
+  {zh:"分钟",py:"fēnzhōng",pos:"量",ja:"分間",note:"二十分钟：20分間"},
+  {zh:"小时",py:"xiǎoshí",pos:"名",ja:"〜時間",note:"两个半小时：2時間半"},
+  {zh:"天",py:"tiān",pos:"名",ja:"〜日（日数）",note:"三天：3日間"},
+  {zh:"星期",py:"xīngqī",pos:"名",ja:"週、週間",note:"三个星期：3週間"}
  ],ps:[]}
 ];
 
@@ -304,7 +376,7 @@ const ITEMS={}, ORDER=[];
 LESSONS.forEach(L=>{
   L.items=[];
   [["w",L.ws||[]],["p",L.ps||[]]].forEach(([k,arr])=>arr.forEach(x=>{
-    const id=L.id+":"+k+":"+x.zh;
+    const id=L.id+":"+k+":"+(x.k||x.zh);
     if(ITEMS[id])return;
     const it={id,lesson:L.id,kind:k,zh:x.zh,py:x.py,pos:x.pos||"",ja:x.ja,note:x.note||""};
     ITEMS[id]=it;L.items.push(it);ORDER.push(id);
